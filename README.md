@@ -1,13 +1,13 @@
 # powershell 1
 ## commande linux et powershell équivalentes
-- cp
-- rm
-- CD
-- mkdir
-- homme
-- histoire
-- alias
-- chat
+- cp > Copy-Item
+- rm > Remove-Item
+- CD > Set-Location
+- mkdir > New-Item
+- man > Get-Help
+- history > Get-History
+- alias > new-Alias
+-  cat > Get-Content
 
 ## commande powershell 
 - Le verbe identifie l'action qui sera effectuée 
